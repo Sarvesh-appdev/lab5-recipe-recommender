@@ -154,7 +154,7 @@
 	p.radio input.first-radio {
 		margin-left: 0;
 	}
-
+    /* layout for array buttons */
 	p.array-buttons {
 		display: flex;
 		justify-content: space-between;
