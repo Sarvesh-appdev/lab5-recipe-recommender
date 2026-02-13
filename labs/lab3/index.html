@@ -1,0 +1,61 @@
+<!-- Lab 3: Simple Inventory Management UI -->
+<!-- Sections: Search, Remove, Add, Total Value, Inventory Display -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title> CSCI 3172 - Lab 3</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <main>
+
+    <h2>Inventory Management System</h2>
+    <section class="box">
+        <h2>Search Items</h2>
+        <input id="searchQuery" type="text" placeholder="e.g., guitar">
+        <button id="searchBtn" type="button">Search</button>
+        <button id="showBtn" type="button">Show All</button>
+    </section>
+
+    <section class="box">
+        <h2>Remove Item</h2>
+        <input id="removeName" type="text" placeholder="e.g.,name of instrument">
+        <button id="removeBtn" type="button">Remove</button>
+    </section>
+
+    <section class="box">
+        <h2>Add Item</h2>
+
+        <label>Name</label> 
+        <input id="name" type="text" placeholder="Item name">
+   
+        <label>Type</label>
+        <input id="type" type="text" placeholder="instrument">
+
+         <label>Price</label> 
+         <input id="price" type="number" placeholder="e.g.., 49.99">
+
+        <label>Quantity</label> 
+        <input id="quantity" type="number" placeholder="e.g., 5">
+
+         <label>Description</label> 
+        <input id="description" type="text" placeholder="brief note about the item">
+
+        <button id="addBtn" type="button">Add Item</button>
+    </section>
+    
+    <section class="box">
+        <h2>Total Inventory Value</h2>
+        <p>$<span id="totalValue">0.00</span></p>
+        <button id="totalBtn" type="button">Calculate Total</button>
+    </section>
+
+    <section class="box">
+        <h2>Inventory</h2>
+        <div id="inventoryList"></div>
+    </section>
+     </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
