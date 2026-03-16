@@ -16,7 +16,7 @@
                 data.forEach(recipe => {
                     result.innerHTML += `<div>
                     <h3>${recipe.title}</h3>
-                    <img src="${recipe.image}" width="200">
+                    <img src="${recipe.image}">
                     <p>Likes: ${recipe.likes}</p>
                     </div>
                 `;
