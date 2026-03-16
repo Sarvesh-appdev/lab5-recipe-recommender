@@ -1,0 +1,26 @@
+  {
+    "name": "lab5",
+    "version": "1.0.0",
+    "main": "index.js",
+    "directories": {
+      "test": "tests"
+    },
+    "scripts": {
+      "test": "jest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+      "dotenv": "^17.3.1",
+      "express": "^5.2.1",
+      "node-fetch": "^3.3.2",
+      "serverless-http": "^4.0.0"
+    },
+    "devDependencies": {
+      "jest": "^29.7.0",
+      "jsdom": "^27.0.1",
+      "supertest": "^7.2.2"
+    }
+  }
